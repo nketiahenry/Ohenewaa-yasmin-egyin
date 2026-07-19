@@ -1,49 +1,92 @@
+"use client";
+
 import Image from "next/image";
 
 export default function Hero() {
   return (
     <section
       id="home"
-      data-aos="fade-up"
-      className="bg-black text-white text-center py-20 px-6"
+      className="min-h-screen bg-black text-white flex items-center justify-center px-6"
     >
-      <Image
-        src="/images/profile.jpg"
-        alt="Ohenewaa Yasmin"
-        width={350}
-        height={350}
-        className="rounded-full border-4 border-pink-500 mx-auto shadow-2xl"
-      />
+      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
 
-      <h1 className="text-6xl md:text-7xl font-extrabold mt-8 text-pink-500">
-        Ohenewaa Yasmin
-      </h1>
+        {/* Left Side */}
+        <div>
+          <p className="text-pink-500 text-lg mb-3">
+            Official Website
+          </p>
 
-      <p className="text-2xl mt-4 text-gray-300">
-        Official Website
-      </p>
+          <h1 className="text-5xl md:text-7xl font-bold leading-tight">
+            Ohenewaa
+            <span className="text-pink-500"> Yasmin</span>
+          </h1>
 
-      <p className="text-xl mt-4 text-gray-400 max-w-3xl mx-auto">
-        Welcome to my official website. Explore my latest photos,
-        videos, premium content, and connect with me on my social
-        media platforms.
-      </p>
+          <p className="mt-6 text-gray-300 text-lg leading-8">
+            Welcome to my official website.
+            Explore my latest photos, videos, premium content,
+            and connect with me on social media.
+          </p>
 
-      <div className="mt-10 flex flex-wrap justify-center gap-4">
+          <div className="mt-8 flex flex-wrap gap-4">
 
-        <a
-          href="#gallery"
-          className="bg-pink-500 hover:bg-pink-600 px-8 py-3 rounded-full text-white font-bold transition"
-        >
-          View Gallery
-        </a>
+            <a
+              href="#gallery"
+              className="bg-pink-500 hover:bg-pink-600 px-7 py-3 rounded-full font-semibold transition"
+            >
+              View Gallery
+            </a>
 
-        <a
-          href="#premium"
-          className="border border-pink-500 hover:bg-pink-500 px-8 py-3 rounded-full text-white font-bold transition"
-        >
-          Premium Content
-        </a>
+            <a
+              href="#videos"
+              className="border border-pink-500 text-pink-500 hover:bg-pink-500 hover:text-white px-7 py-3 rounded-full font-semibold transition"
+            >
+              Watch Videos
+            </a>
+
+          </div>
+
+          <div className="mt-10 flex gap-6">
+
+            <a
+              href="https://www.tiktok.com/@ohenewaa_yasmin_lil_beef?_r=1&_t=ZS-985sygtttVy"
+              target="_blank"
+              className="text-pink-500 hover:text-white"
+            >
+              TikTok
+            </a>
+
+            <a
+              href="https://x.com/ohenewaayasmin?s=11"
+              target="_blank"
+              className="text-pink-500 hover:text-white"
+            >
+              X
+            </a>
+
+            <a
+              href="https://youtube.com/@ohenewaa-g5n?si=2qqH1QOFPxrXWNd-"
+              target="_blank"
+              className="text-pink-500 hover:text-white"
+            >
+              YouTube
+            </a>
+
+          </div>
+
+        </div>
+
+        {/* Right Side */}
+        <div className="flex justify-center">
+
+          <Image
+            src="/images/profile.jpg"
+            alt="Ohenewaa Yasmin"
+            width={450}
+            height={550}
+            className="rounded-3xl shadow-2xl border-4 border-pink-500 object-cover"
+          />
+
+        </div>
 
       </div>
     </section>
